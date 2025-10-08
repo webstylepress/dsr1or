@@ -57,13 +57,13 @@
 						{
 							method: 'POST',
 							headers: {
-								Authorization: 'Bearer <API Key from Open Router>',
+								Authorization: 'Bearer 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',
 								'HTTP-Referer': 'https://www.sitename.com',
 								'X-Title': 'SiteName',
 								'Content-Type': 'application/json',
 							},
 							body: JSON.stringify({
-								model: 'deepseek/deepseek-r1:free',
+								model: 'deepseek/deepseek-chat-v3.1:free',
 								messages: [{ role: 'user', content: input }],
 							}),
 						},
@@ -80,3 +80,4 @@
 		</script>
 	</body>
 </html>
+
